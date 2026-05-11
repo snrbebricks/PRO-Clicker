@@ -37,4 +37,10 @@ public partial class MainWindow : Window
         _vm.Player.Score = 0;
         _vm.Character.OutfitIndex = 1;
     }
+    private void OpenShop_Click(object sender, RoutedEventArgs e)
+    {
+        var win = new ShopWindow(_vm.ShopViewModel, _vm.Player);
+        win.Owner = this;
+        win.ShowDialog();
+    }
 }

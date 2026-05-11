@@ -7,5 +7,6 @@ namespace clicker.Models
         [ObservableProperty] private double score = 0;
         [ObservableProperty] private double clickValue = 1;
         [ObservableProperty] private double passiveIncome = 0;
+        [ObservableProperty] private double boosterMultiplier = 1.0;
     }
 }

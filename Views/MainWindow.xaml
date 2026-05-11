@@ -96,7 +96,7 @@
             <Button Click="ResetGame_Click"
                     Padding="14,8" Cursor="Hand"
                     Background="#E0E0E0" Foreground="#333"
-                    BorderThickness="0">
+                    BorderThickness="0" Margin="0,0,12,0">
                 <Button.Resources>
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="8"/>
@@ -109,6 +109,24 @@
                                               VerticalAlignment="Center"
                                               Margin="0,0,6,0"/>
                     <TextBlock Text="Сброс" VerticalAlignment="Center"/>
+                </StackPanel>
+            </Button>
+            <Button Click="OpenShop_Click"
+        Padding="14,8" Cursor="Hand"
+        Background="#E6A817" Foreground="White"
+        BorderThickness="0" Margin="0,0,12,0">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="8"/>
+                    </Style>
+                </Button.Resources>
+                <StackPanel Orientation="Horizontal">
+                    <iconPacks:PackIconLucide Kind="ShoppingBag"
+                                  Width="16" Height="16"
+                                  Foreground="White"
+                                  VerticalAlignment="Center"
+                                  Margin="0,0,6,0"/>
+                    <TextBlock Text="Магазин" VerticalAlignment="Center"/>
                 </StackPanel>
             </Button>
         </StackPanel>
